@@ -1,0 +1,9 @@
+{% extends 'blog/base.html' %}
+{% block content %}
+  <h2>Create Post</h2>
+  <form method="post">{% csrf_token %}
+    {{ form.title.label_tag }}<br>{{ form.title }}<br>
+    {{ form.text.label_tag }}<br>{{ form.text }}<br>
+    <button type="submit">Create</button>
+  </form>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends 'blog/base.html' %}
+{% block content %}
+  <h2>Signup</h2>
+  {% if error %}<p class="error">{{ error }}</p>{% endif %}
+  <form method="post">{% csrf_token %}
+    {{ form.username.label_tag }}<br>{{ form.username }}<br>
+    {{ form.password.label_tag }}<br>{{ form.password }}<br>
+    {{ form.mobile.label_tag }}<br>{{ form.mobile }}<br>
+    <button type="submit">Send OTP</button>
+  </form>
+{% endblock %}
